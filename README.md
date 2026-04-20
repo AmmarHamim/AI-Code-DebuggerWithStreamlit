@@ -1,4 +1,4 @@
-# 🐞 AI Code Debugger (Image to Solution)
+# 🐞 AI Code Debugger
 
 An AI-powered Streamlit application that helps you debug code errors directly from screenshots using the Gemini API.
 
